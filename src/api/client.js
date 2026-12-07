@@ -1,4 +1,4 @@
-// Small fetch wrapper for the psofts FastAPI backend (../backend), live at https://psofts.com.
+// Small fetch wrapper for the psofts FastAPI backend (../backend), live at https://cloudapi.examrankers.com.
 //
 // The backend's base URL is VITE_API_URL, set per mode in .env.development / .env.production.
 // Dev (`npm run dev`): relative URLs; the Vite proxy (vite.config.js) forwards /auth, /api and
@@ -7,7 +7,7 @@
 //   If this panel is hosted on a different domain, add that domain to the backend's
 //   CORS_ORIGINS env var on the server, eg. CORS_ORIGINS=https://admin.psofts.com
 
-export const DEFAULT_API_URL = 'https://psofts.com'
+export const DEFAULT_API_URL = 'https://cloudapi.examrankers.com'
 
 const API_URL = (import.meta.env.DEV ? '' : import.meta.env.VITE_API_URL || DEFAULT_API_URL).replace(/\/+$/, '')
 const TOKEN_KEY = 'auth_token' // same key the backend's own admin pages use
